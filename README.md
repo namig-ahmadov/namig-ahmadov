@@ -1,5 +1,5 @@
 # 💫 About Me:
- 🔭 I’m currently working on [NetSintel](https://github.com/namig-ahmadov/netsentinel)<br>🌱 I’m currently learning Golang, Rust, Pytorch<br><br>👯 I’m looking to collaborate on Web3 Based Social Media App (Aurora)<br><br>💬 Ask me about Penetration Testing, Python, Flutter, SOC, Robotics<br><br>📫 How to reach me n356d@proton.me
+ 🔭 I’m currently working on [NetSintel](https://github.com/namig-ahmadov/netsentinel)<br>🌱 I’m currently learning Golang, Rust, Pytorch<br><br>👯 I’m looking to collaborate on Web3 Based Social Media App (Aurora)<br><br>💬 Ask me about Penetration Testing, Python, Flutter, SOC, Robotics<br><br>📫 How to reach me n356d@proton.me :>
 
 
 ## 🌐 Socials:
