@@ -22,9 +22,6 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/namig-ahmadov">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=namig-ahmadov&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="namig-ahmadov's GitHub Stats" />
-  </a>
   <img src="https://streak-stats.demolab.com/?user=namig-ahmadov&theme=radical&hide_border=true&cache_seconds=86400" alt="namig-ahmadov's GitHub Streak" width="49%" />
 </p>
 <p align="center">
