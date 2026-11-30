@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Namig%20Ahmadov&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Flutter%20Dev%20%7C%20Security%20Researcher%20%7C%20Penetration%20Tester%20%7C%20Robotics&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Namig%20Ahmadov&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Flutter%20Dev%20%7C%20Penetration%20Tester%20%7C%20Web3%20%7C%20Robotics&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=namig-ahmadov">
@@ -8,9 +8,9 @@
 
 ## 📌 About Me
 - 🔭 I’m currently working on NetSintel
-- 🌱 I’m currently learning Golang, Rust, Pytorch
-- 👯 I’m looking to collaborate on Web3 Based Social Media App (Aurora)
-- 💬 Ask me about Penetration Testing, Python, Flutter, SOC, Robotics
+- 🌱 I’m currently learning Golang, Rust, Solidity
+- 👯 I’m looking to collaborate on Web3 Powered Social Media App (Aurora)
+- 💬 Ask me about Penetration Testing, Python, Flutter, Web3, Robotics
 - 📫 How to reach me n356d@proton.me :>
 
 
@@ -22,9 +22,6 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=namig-ahmadov&theme=radical&hide_border=true&cache_seconds=86400" alt="namig-ahmadov's GitHub Streak" width="49%" />
-</p>
-<p align="center">
   <img src="https://trophy.ryglcloud.net/?username=namig-ahmadov&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Namig Ahmadov's GitHub Trophies" />
 </p>
 
@@ -35,6 +32,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" />&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-ar21.svg" alt="Rust" width="40" />
 
@@ -50,7 +48,8 @@
 
 <h3 align="center">Backend</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />
 
 </p>
 
@@ -80,18 +79,13 @@
 
 </p>
 
-<p align="center">
-  <a href="https://github.com/namig-ahmadov">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=namig-ahmadov&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
 ![Top language](https://stats.pphat.top/languages?username=namig-ahmadov)
 <br/>
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/namig-ahmadov-0ab564288/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Namig Ahmadov's LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/namig-ahmadovv/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Namig Ahmadov's LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="https://x.com/namig_ahmadovv"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white&color=FF00FF" alt="Namig Ahmadov's Twitter"/></a>&nbsp;&nbsp;
   <a href="mailto:n356d@proton.me"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Namig Ahmadov's Email"/></a>
 </p>
 
