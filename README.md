@@ -1,8 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Namig%20Ahmadov&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Flutter%20Dev%20%7C%20Security%20Researcher%20%7C%20Penetration%20Tester%20%7C%20Robotics&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=namig_ahmadov">
-    <img src="https://komarev.com/ghpvc/?username=namig_ahmadov&label=Profile%20views&color=00FFFF&style=flat-square" alt="namig_ahmadov's profile views" />
+  <a href="https://komarev.com/ghpvc/?username=namig-ahmadov">
+    <img src="https://komarev.com/ghpvc/?username=namig-ahmadov&label=Profile%20views&color=00FFFF&style=flat-square" alt="namig-ahmadov's profile views" />
   </a>
 </p>
 
@@ -22,16 +22,13 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/namig_ahmadov">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=namig_ahmadov&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="namig_ahmadov's GitHub Stats" />
+  <a href="https://github.com/namig-ahmadov">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=namig-ahmadov&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="namig-ahmadov's GitHub Stats" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=namig_ahmadov&theme=radical&hide_border=true&cache_seconds=86400" alt="namig_ahmadov's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=namig-ahmadov&theme=radical&hide_border=true&cache_seconds=86400" alt="namig-ahmadov's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=namig_ahmadov&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Namig Ahmadov's GitHub Trophies" />
-</p>
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
+  <img src="https://trophy.ryglcloud.net/?username=namig-ahmadov&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Namig Ahmadov's GitHub Trophies" />
 </p>
 
 
@@ -87,12 +84,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/namig_ahmadov">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=namig_ahmadov&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+  <a href="https://github.com/namig-ahmadov">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=namig-ahmadov&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
-![Top language](https://stats.pphat.top/languages?username=namig_ahmadov)
+![Top language](https://stats.pphat.top/languages?username=namig-ahmadov)
 <br/>
 
 ## 🔗 Connect with Me
@@ -108,3 +105,4 @@
 </picture>
 
 <p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+
